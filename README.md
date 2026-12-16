@@ -60,9 +60,6 @@ There is nothing to install and no sign-up required. Everything runs inside your
 2. **Double-click the file** in your **Downloads** folder. It opens straight into Chrome, Edge, Safari, or Firefox.
 3. **Use it anywhere, anytime.** Bookmark it or keep it on a USB drive. You can even turn off your Wi-Fi and every feature still works.
 
-> **Using a phone or tablet?**\
-> Some mobile file apps block local `.html` files from running properly. On iPhone or Android, it works best when opened from a hosted web link (like GitHub Pages) rather than from your Downloads folder.
-
 ---
 
 ## What You Can Do
