@@ -2,7 +2,9 @@
 
 <!-- Warm Minimalist Header matching ImgLite UI --> <br>
 
-<h1><i>ImgLite</i></h1>
+<h1>
+  <img src="./assets/logo-header.svg" alt="ImgLite" height="64">
+</h1>
 
 <p> <strong>Fast, private image resizer and editor right in your browser, with no uploads, no ads, and no accounts.</strong> </p>
 
