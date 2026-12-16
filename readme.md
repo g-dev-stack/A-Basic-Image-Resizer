@@ -10,7 +10,7 @@
 
 <br>
 
-<!-- Primary Action Button matching the terracotta-coral CTA --> <a href="./PureOffline_Image_Editor.html"> <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_Download_ImgLite-e07356?style=for-the-badge&logoColor=white" alt="Download ImgLite" height="42"> </a>
+<!-- Primary Action Button matching the terracotta-coral CTA --> <a href="./ImgLite.html"> <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_Download_ImgLite-e07356?style=for-the-badge&logoColor=white" alt="Download ImgLite" height="42"> </a>
 
 <p> <sub><em>(If clicking opens the code view on GitHub, click the <strong>Download raw file</strong> button in the top-right corner to save it.)</em></sub> </p>
 
