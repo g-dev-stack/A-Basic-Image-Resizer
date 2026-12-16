@@ -1,18 +1,30 @@
 <div align="center">
 
+<!-- Warm Minimalist Header matching ImgLite UI --> <br>
+
 <h1><i>ImgLite</i></h1>
 
-**Fast, private photo editing right in your browser — no uploads, no ads, no accounts.**
+<p> <strong>Fast, private photo editing right in your browser — no uploads, no ads, no accounts.</strong> </p>
 
-`100% Offline` · `Zero Telemetry` · `EXIF Stripped by Default` · `Single HTML File`
+<!-- Aesthetic Status Badges matching the app's pill tags --> <p> <img src="https://img.shields.io/badge/100%25_Local-No_Uploads-d9e8dc?style=for-the-badge&labelColor=e8f2ea&color=2d5a3c" alt="100% Local"> <img src="https://img.shields.io/badge/Zero_Telemetry-EXIF_Stripped-f5e6e0?style=for-the-badge&labelColor=faf2ef&color=8c4a32" alt="Zero Telemetry"> <img src="https://img.shields.io/badge/Single_HTML-Offline_Ready-eceae4?style=for-the-badge&labelColor=f5f4f0&color=4a4843" alt="Single HTML File"> </p>
 
 <br>
 
-### [⬇️ Download ImgLite](https://www.google.com/search?q=.%2FPureOffline_Image_Editor.html)
+<!-- Primary Action Button matching the terracotta-coral CTA --> <a href="./PureOffline_Image_Editor.html"> <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_Download_ImgLite-e07356?style=for-the-badge&logoColor=white" alt="Download ImgLite" height="42"> </a>
 
-*(If clicking opens the code view on GitHub, click the **Download raw file** button in the top-right corner to save it.)*
+<p> <sub><em>(If clicking opens the code view on GitHub, click the <strong>Download raw file</strong> button in the top-right corner to save it.)</em></sub> </p>
+
+<br>
 
 </div>
+
+---
+
+## Features at a Glance
+
+> **Note:** Make sure to save your three screenshots in an `assets/` folder in your repository using the filenames below (`single-editor.png`, `batch-convert.png`, and `collage-maker.png`).
+
+<table> <tr> <td width="33.3%" align="center" valign="top"> <h3>Single Photo Editor</h3> <img src="./assets/single-editor.png" alt="ImgLite Single Photo Editor Interface" width="100%"> <p align="left"> <sub>• <strong>Privacy Redaction:</strong> Permanently pixelate, blur, or blackout sensitive info.<br> • <strong>EXIF Stripping:</strong> Clean hidden GPS & camera data without resizing.<br> • <strong>Precision Crop & Resize:</strong> Passport, ID, 4K, and exact target KB/MB limits.</sub> </p> </td> <td width="33.3%" align="center" valign="top"> <h3>Batch & Convert</h3> <img src="./assets/batch-convert.png" alt="ImgLite Batch & Convert Interface" width="100%"> <p align="left"> <sub>• <strong>Bulk Processing:</strong> Convert, resize, and crop up to 30 photos (250 MB) at once.<br> • <strong>Auto EXIF Cleaning:</strong> Metadata is automatically stripped from every batch file.<br> • <strong>One-Click ZIP Export:</strong> Download all processed images neatly packaged together.</sub> </p> </td> <td width="33.3%" align="center" valign="top"> <h3>Collage Maker</h3> <img src="./assets/collage-maker.png" alt="ImgLite Collage Maker Interface" width="100%"> <p align="left"> <sub>• <strong>Flexible Templates:</strong> Clean multi-slot grids for 2 to 6 photos.<br> • <strong>Custom Styling:</strong> Fine-tune spacing gaps, corner radius, and backgrounds.<br> • <strong>Instant Export:</strong> High-resolution PNG downloads processed locally.</sub> </p> </td> </tr> </table>
 
 ---
 
@@ -20,25 +32,21 @@
 
 There is nothing to install and no sign-up required. Everything runs inside your web browser using your own computer's memory.
 
-1. **Download the file** using the link above (it's a single lightweight `.html` file).
+1. **Download the file** using the button above (it's a single lightweight `.html` file).
 2. **Double-click the file** in your **Downloads** folder — it opens straight into Chrome, Edge, Safari, or Firefox.
 3. **Use it anywhere, anytime** — bookmark it or keep it on a USB drive. You can even turn off your Wi-Fi and every feature still works.
 
-> **Using a phone or tablet?** Some mobile file apps block local `.html` files from running properly. On iPhone or Android, it works best when opened from a hosted web link (like GitHub Pages) rather than from your Downloads folder.
+> **Using a phone or tablet?**\
+> Some mobile file apps block local `.html` files from running properly. On iPhone or Android, it works best when opened from a hosted web link (like GitHub Pages) rather than from your Downloads folder.
 
 ---
 
 ## What You Can Do
 
-* **Open, Drop, or Paste Screenshots:** Drag any photo onto the window, click **Open**, or press `Ctrl+V` (`Cmd+V` on Mac) to paste a screenshot straight from your clipboard. Copy the finished image back to your clipboard in one click.
-* **Shrink to an Exact File Size (KB / MB):** Need a photo strictly under `200 KB` or `1 MB` for a form, job portal, or visa application? Enter your target size and ImgLite automatically finds the sharpest quality that fits under the limit.
-* **Real Privacy Redaction:** Drag to **Pixelate**, **Blur**, or place a **Solid Box** over faces, license plates, or personal info. Redactions permanently alter the actual image pixels when saved — never a removable overlay.
-* **Automatic EXIF Metadata Removal:** Photos often hide your camera model, date, and GPS location inside the file. Every saved image removes this hidden data automatically, and a dedicated **Strip EXIF Only** button cleans photos without resizing or cropping.
+<table> <tr> <td width="50%" valign="top"> <h4>Privacy & Metadata</h4> <ul> <li><strong>Real Privacy Redaction:</strong> Drag to <strong>Pixelate</strong>, <strong>Blur</strong>, or place a <strong>Solid Box</strong> over faces, license plates, or personal info. Redactions permanently alter image pixels on export.</li> <li><strong>Automatic EXIF Removal:</strong> Every saved image strips camera model, date, and GPS location automatically, plus a one-click <strong>Strip EXIF Only</strong> tool.</li> <li><strong>100% Client-Side:</strong> Zero servers, zero tracking, and zero network requests.</li> </ul> </td> <td width="50%" valign="top"> <h4>Editing, Batch & Collages</h4> <ul> <li><strong>Exact File Size (KB / MB):</strong> Enter a target limit (e.g., <code>200 KB</code>) for forms or portals and ImgLite finds the sharpest quality that fits.</li> <li><strong>Quick Clipboard Workflow:</strong> Paste screenshots with <code>Ctrl+V</code> / <code>Cmd+V</code> and copy results back in one click.</li> <li><strong>Batch & Convert:</strong> Process up to <strong>30 photos</strong> at once into a single <code>.zip</code> across JPEG, PNG, WebP, AVIF, BMP, and ICO.</li> </ul> </td> </tr> </table>
+
 * **Easy Crop & Resize Templates:** Pick ready-made presets for **Passport Photos** (`35 × 45 mm` or `2 × 2 in`), **ID Cards**, **A4 Print**, **1080p / 4K**, **Square Posts**, and **Stories** — or enter exact pixel dimensions.
-* **Convert Between Formats:** Save as **JPEG**, **PNG**, **WebP**, **AVIF** *(where supported by your browser)*, **BMP**, or **ICO** *(for website favicons and app icons)*, with custom background fill for transparent images converted to JPEG/BMP.
 * **Adjustments, Borders & Split Compare:** Fine-tune brightness, contrast, saturation, and grayscale, add a colored border or rounded corners, and use the **Compare** slider to drag between Before and After.
-* **Batch & Convert:** Process up to **30 photos (250 MB total)** at once and download them all together in a single `.zip` file.
-* **Collage Maker:** Arrange 2 to 6 photos into clean grid layouts with custom spacing, rounded corners, and background colors.
 
 ---
 
@@ -52,16 +60,10 @@ There is nothing to install and no sign-up required. Everything runs inside your
 
 ---
 
----
-
 ## License
 
 **Copyright © 2026 Gokul K L. All Rights Reserved.**
 
-ImgLite is **free for personal, non-commercial, offline use**. Commercial use, selling, rebranding, or re-launching it under another name or website is not permitted without written permission. See the [LICENSE](https://www.google.com/search?q=.%2FLICENSE) file for full details.
+ImgLite is **free for personal, non-commercial, offline use**. Commercial use, selling, rebranding, or re-launching it under another name or website is not permitted without written permission. See the [LICENSE](./LICENSE) file for full details.
 
-<div align="center">
-
-**Your photos never leave your device.**
-
-</div>
+<div align="center"> <br> <code>Your photos never leave your device.</code> </div>
