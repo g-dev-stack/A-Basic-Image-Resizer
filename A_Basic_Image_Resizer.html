@@ -3,7 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ImgLite</title>
+  <title>A Basic Image Resizer</title>
+  <meta name="application-name" content="A Basic Image Resizer" />
+  <meta name="author" content="Gokul K L" />
+  <meta name="copyright" content="© 2026 Gokul K L. All rights reserved. Personal, non-commercial use only." />
   <style>
     :root {
       --font-script: "New York", "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
@@ -296,8 +299,18 @@
       flex: 1;
       min-height: 0;
       overflow: hidden;
-      padding: 0 20px 18px;
+      padding: 0 20px 10px;
       gap: 16px;
+    }
+
+    .app-footer {
+      flex-shrink: 0;
+      text-align: center;
+      padding: 4px 20px 10px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--text-subtle);
+      letter-spacing: 0.02em;
     }
     .view-panel.hidden { display: none !important; }
 
@@ -739,7 +752,7 @@
     <header class="headerbar">
       <div class="header-left">
         <div class="brand">
-          <span class="brand-title">ImgLite</span>
+          <span class="brand-title">A Basic Image Resizer</span>
           <span class="brand-badge">100% Local • No Uploads</span>
         </div>
         <span id="filePill" class="file-pill"></span>
@@ -793,7 +806,7 @@
           <div class="empty-icon-wrap">
             <svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
           </div>
-          <div class="empty-title">ImgLite</div>
+          <div class="empty-title">A Basic Image Resizer</div>
           <div class="empty-subtitle">Drop, open, or paste (Ctrl+V) any image to crop, resize, redact sensitive areas, add borders, adjust colors, strip EXIF metadata, or convert formats—instantly in your browser.</div>
           <div class="empty-actions">
             <button id="emptyOpenBtn" class="btn btn-suggested" type="button">
@@ -1276,6 +1289,10 @@
         </section>
       </aside>
     </main>
+
+    <footer class="app-footer">
+      © 2026 Gokul K L. All rights reserved. Personal, non-commercial use only.
+    </footer>
   </div>
 
   <!-- Large File Safety Modal -->
@@ -3008,7 +3025,7 @@
         }
         renderBatchList();
         const zipBlob = buildZipBlob(zipEntries);
-        triggerDownload(zipBlob, `ImgLite-Batch-${zipEntries.length}.zip`);
+        triggerDownload(zipBlob, `A-Basic-Image-Resizer-Batch-${zipEntries.length}.zip`);
         showToast(`Downloaded ${zipEntries.length} images as ZIP!`);
         $('batchRunBtn').disabled = false;
       });
@@ -3141,7 +3158,7 @@
         drawCollageToCanvas(off, cw, ch);
         const blob = await encodeCanvas(off, 'image/png');
         off.width = 0; off.height = 0;
-        triggerDownload(blob, `ImgLite-Collage-${cw}x${ch}.png`);
+        triggerDownload(blob, `A-Basic-Image-Resizer-Collage-${cw}x${ch}.png`);
         showToast('Collage saved (EXIF-free PNG)!');
       });
 

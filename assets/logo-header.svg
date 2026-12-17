@@ -1,18 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 76" width="280" height="76" role="img" aria-label="ImgLite">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 96" width="740" height="96" role="img" aria-label="A Basic Image Resizer">
   <style>
-    .logo-text {
+    .wordmark {
       font-family: "New York", "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
       font-style: italic;
-      font-weight: 500;
-      font-size: 56px;
+      font-weight: 400;
+      font-size: 68px;
+      letter-spacing: -1px;
       fill: #1f1c1a;
-      letter-spacing: -0.01em;
     }
     @media (prefers-color-scheme: dark) {
-      .logo-text {
-        fill: #f5f2f6;
+      .wordmark {
+        fill: #f3ede4;
       }
     }
   </style>
-  <text x="50%" y="56" text-anchor="middle" class="logo-text">ImgLite</text>
+  <text x="50%" y="68" text-anchor="middle" class="wordmark">A Basic Image Resizer</text>
 </svg>
