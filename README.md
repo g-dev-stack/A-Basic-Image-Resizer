@@ -1,6 +1,6 @@
 <div align="center">
 
-<!-- Warm Minimalist Header matching A Basic Image Resizer UI --> <br>
+<!-- Google Material 3 Header matching A Basic Image Resizer UI --> <br>
 
 <h1>
 <img src="./assets/logo-header.svg" alt="A Basic Image Resizer" height="64">
@@ -8,9 +8,9 @@
 
 <p> <strong>Fast, private image resizer and editor right in your browser, with no uploads, no ads, and no accounts.</strong> </p>
 
-<!-- Aesthetic Status Badges matching the app's pill tags --> <p> <img src="https://img.shields.io/badge/100%25_Local-No_Uploads-d9e8dc?style=for-the-badge&labelColor=e8f2ea&color=2d5a3c" alt="100% Local"> <img src="https://img.shields.io/badge/Zero_Telemetry-EXIF_Stripped-f5e6e0?style=for-the-badge&labelColor=faf2ef&color=8c4a32" alt="Zero Telemetry"> <img src="https://img.shields.io/badge/Single_HTML-Offline_Ready-eceae4?style=for-the-badge&labelColor=f5f4f0&color=4a4843" alt="Single HTML File"> </p>
+<!-- Material 3 Pill Status Badges --> <p> <img src="./assets/badge-local.svg" alt="100% Local: No Uploads" height="32"> <img src="./assets/badge-telemetry.svg" alt="Zero Telemetry: EXIF Stripped" height="32"> <img src="./assets/badge-offline.svg" alt="Single HTML: Offline Ready" height="32"> </p>
 
-<!-- Primary Action Button matching the terracotta-coral CTA --> <a href="./A_Basic_Image_Resizer.html"> <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_Download_A_Basic_Image_Resizer-e07356?style=for-the-badge&logoColor=white" alt="Download A Basic Image Resizer" height="42"> </a>
+<!-- Primary Action Button (Material 3 Pill) --> <a href="./A_Basic_Image_Resizer.html"> <img src="./assets/btn-download.svg" alt="Download A Basic Image Resizer" height="44"> </a>
 
 <p> <sub><em>(If clicking opens the code view on GitHub, click the <strong>Download raw file</strong> button on the right side to save it.)</em></sub> </p>
 
@@ -78,6 +78,6 @@ There is nothing to install and no sign-up required. Everything runs inside your
 
 **Copyright © 2026 Gokul K L. All Rights Reserved.**
 
-A Basic Image Resizer is **free for personal, non-commercial, offline use**. Commercial use, selling, rebranding, or re-launching it under another name or website is not permitted without written permission. See the [LICENSE](https://www.google.com/search?q=.%2FLICENSE) file for full details.
+A Basic Image Resizer is **free for personal, non-commercial, offline use**. Commercial use, selling, rebranding, or re-launching it under another name or website is not permitted without written permission. See the [LICENSE](./LICENSE) file for full details.
 
 <div align="center"> <br> <code>Your photos never leave your device.</code> </div>
